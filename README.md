@@ -20,12 +20,11 @@ Hi, I'm Shahab, a software developer from Peshawar, Pakistan 🇵🇰. I build t
   <a href="https://github.com/Shahabmustafa/islamic"><img src="assets/projects/noorvia.svg" width="694" alt="Noorvia, a Muslim companion app with Quran, prayer times, Qibla and masjid finder, in development" /></a>
 </p>
 <p align="center">
-  <img src="assets/projects/pos.svg" width="345" alt="POS System: mobile and web, with roles for admin, branch and warehouse" />
-  <img src="assets/projects/coffee.svg" width="345" alt="Evo Coffee: coffee ordering with Square payments, order tracking and coupons" />
+  <img src="assets/projects/jan-ghani.svg" width="694" alt="Jan Ghani, a POS and retail management system for a two-branch grocery mart" />
 </p>
 <p align="center">
-  <img src="assets/projects/chat.svg" width="345" alt="Group Chat App: real-time messaging on Firebase with OTP login and media sharing" />
-  <img src="assets/projects/education.svg" width="345" alt="Educational Link App: connects parents, teachers and principals" />
+  <img src="assets/projects/pos.svg" width="345" alt="POS System: mobile and web, with roles for admin, branch and warehouse" />
+  <img src="assets/projects/coffee.svg" width="345" alt="Evo Coffee: coffee ordering with Square payments, order tracking and coupons" />
 </p>
 
 ## Tech stack
