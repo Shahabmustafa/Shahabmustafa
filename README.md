@@ -1,86 +1,41 @@
-<h1 align="center">Shahab Mustafa</h1>
-
 <p align="center">
-  <b>Flutter Developer</b><br />
-  Cross-platform apps for mobile, web, and desktop<br />
-  Peshawar, Pakistan 🇵🇰
+  <img src="assets/banner.svg" width="100%" alt="Shahab Mustafa, Flutter developer building POS systems, SaaS products and offline-first apps" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/shahab-mustafa-842688211"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@shahabmustafa57"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://www.fiverr.com/shahab_mustafa"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
-  <a href="https://twitter.com/ShahabMustafa9"><img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" /></a>
+  <a href="https://linkedin.com/in/shahab-mustafa-842688211"><img src="assets/links/linkedin.svg" height="42" alt="LinkedIn" /></a>
+  <a href="https://www.fiverr.com/shahab_mustafa"><img src="assets/links/fiverr.svg" height="42" alt="Fiverr" /></a>
+  <a href="https://medium.com/@shahabmustafa57"><img src="assets/links/medium.svg" height="42" alt="Medium" /></a>
+  <a href="https://twitter.com/ShahabMustafa9"><img src="assets/links/x.svg" height="42" alt="Twitter" /></a>
 </p>
 
----
+Hi, I'm Shahab, a software developer from Peshawar, Pakistan 🇵🇰. I build the apps shops run on: billing counters, stock, branches and reports, from one Flutter codebase, and designed to keep working when the internet drops. I also study Computer Science and write step-by-step Flutter tutorials on [Medium](https://medium.com/@shahabmustafa57).
 
-## About Me
+## Projects
 
-I build production Flutter apps for businesses, with a focus on **point-of-sale systems**, **SaaS products**, and **offline-first apps** that keep working when the internet doesn't.
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.pao.pao"><img src="assets/projects/pao.svg" width="694" alt="PAO, a free item-sharing app on Google Play" /></a>
+</p>
+<p align="center">
+  <img src="assets/projects/pos.svg" width="345" alt="POS System: mobile and web, with roles for admin, branch and warehouse" />
+  <img src="assets/projects/coffee.svg" width="345" alt="Evo Coffee: coffee ordering with Square payments, order tracking and coupons" />
+</p>
+<p align="center">
+  <img src="assets/projects/chat.svg" width="345" alt="Group Chat App: real-time messaging on Firebase with OTP login and media sharing" />
+  <img src="assets/projects/education.svg" width="345" alt="Educational Link App: connects parents, teachers and principals" />
+</p>
 
-- 🛒 Building POS and business management software for retail shops
-- 📱 Creator of **PAO**, a free item-sharing app live on Google Play
-- 🎓 Studying Computer Science, with a keen interest in full-stack development and AI
-- ✍️ Writing step-by-step Flutter tutorials on [Medium](https://medium.com/@shahabmustafa57)
+## Tech stack
 
----
+<p align="center">
+  <img src="assets/stack/flutter.svg" width="84" alt="Flutter" /> <img src="assets/stack/dart.svg" width="84" alt="Dart" /> <img src="assets/stack/firebase.svg" width="84" alt="Firebase" /> <img src="assets/stack/supabase.svg" width="84" alt="Supabase" /> <img src="assets/stack/postgresql.svg" width="84" alt="PostgreSQL" /> <img src="assets/stack/sqlite.svg" width="84" alt="SQLite" /> <img src="assets/stack/stripe.svg" width="84" alt="Stripe" /> <img src="assets/stack/square.svg" width="84" alt="Square" /> <img src="assets/stack/paypal.svg" width="84" alt="PayPal" /> <img src="assets/stack/googlemaps.svg" width="84" alt="Maps" /> <img src="assets/stack/python.svg" width="84" alt="Python" /> <img src="assets/stack/javascript.svg" width="84" alt="JavaScript" /> <img src="assets/stack/cplusplus.svg" width="84" alt="C++" /> <img src="assets/stack/git.svg" width="84" alt="Git" /> <img src="assets/stack/postman.svg" width="84" alt="Postman" /> <img src="assets/stack/figma.svg" width="84" alt="Figma" />
+</p>
 
-## Featured Projects
+<p align="center">
+  <b>State management</b> Riverpod, BLoC, Provider, GetX<br />
+  <b>Also</b> REST APIs, WebSockets, Hive, Google Pay, Apple Pay, Google and Apple Sign-In
+</p>
 
-| Project | What it does | Highlights |
-| :-- | :-- | :-- |
-| **[PAO](https://play.google.com/store/apps/details?id=com.pao.pao)** | Lets people give away items they no longer need, for free | Live on Google Play |
-| **POS System** | Point of sale for mobile and web | Separate access for admin, branch, and warehouse |
-| **Evo Coffee** | Online coffee ordering app | Square payments, order tracking, coupons |
-| **Group Chat App** | Real-time group messaging | Firebase backend, OTP verification, media sharing |
-| **Educational Link App** | Connects parents, teachers, and principals | Communication and school updates in one place |
+## Work with me
 
----
-
-## Tech Stack
-
-**Mobile, web, and desktop**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Riverpod](https://img.shields.io/badge/Riverpod-2D3748?style=flat-square)
-![BLoC](https://img.shields.io/badge/BLoC-2D3748?style=flat-square)
-![Provider](https://img.shields.io/badge/Provider-2D3748?style=flat-square)
-![GetX](https://img.shields.io/badge/GetX-2D3748?style=flat-square)
-
-**Backend and databases**
-
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-1F1F1F?style=flat-square&logo=supabase&logoColor=3FCF8E)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Hive](https://img.shields.io/badge/Hive-2D3748?style=flat-square)
-![REST API](https://img.shields.io/badge/REST_API-2D3748?style=flat-square)
-![WebSockets](https://img.shields.io/badge/WebSockets-2D3748?style=flat-square)
-
-**Payments and authentication**
-
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
-![Square](https://img.shields.io/badge/Square-3E4348?style=flat-square&logo=square&logoColor=white)
-![PayPal](https://img.shields.io/badge/PayPal-003087?style=flat-square&logo=paypal&logoColor=white)
-![Google Pay](https://img.shields.io/badge/Google_Pay-4285F4?style=flat-square&logo=googlepay&logoColor=white)
-![Apple Pay](https://img.shields.io/badge/Apple_Pay-000000?style=flat-square&logo=applepay&logoColor=white)
-![Google Sign-In](https://img.shields.io/badge/Google_Sign--In-4285F4?style=flat-square&logo=google&logoColor=white)
-![Apple Sign-In](https://img.shields.io/badge/Apple_Sign--In-000000?style=flat-square&logo=apple&logoColor=white)
-
-**Languages and tools**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
----
-
-## Let's Work Together
-
-Need a Flutter app, a POS system, or help with an existing project? Message me on [LinkedIn](https://linkedin.com/in/shahab-mustafa-842688211) or hire me on [Fiverr](https://www.fiverr.com/shahab_mustafa).
+Need a POS system, a new Flutter app, or help with one you already have? Message me on [LinkedIn](https://linkedin.com/in/shahab-mustafa-842688211) or order on [Fiverr](https://www.fiverr.com/shahab_mustafa).
