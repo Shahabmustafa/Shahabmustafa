@@ -17,6 +17,9 @@ Hi, I'm Shahab, a software developer from Peshawar, Pakistan 🇵🇰. I build t
   <a href="https://play.google.com/store/apps/details?id=com.pao.pao"><img src="assets/projects/pao.svg" width="694" alt="PAO, a free item-sharing app on Google Play" /></a>
 </p>
 <p align="center">
+  <a href="https://github.com/Shahabmustafa/islamic"><img src="assets/projects/noorvia.svg" width="694" alt="Noorvia, a Muslim companion app with Quran, prayer times, Qibla and masjid finder, in development" /></a>
+</p>
+<p align="center">
   <img src="assets/projects/pos.svg" width="345" alt="POS System: mobile and web, with roles for admin, branch and warehouse" />
   <img src="assets/projects/coffee.svg" width="345" alt="Evo Coffee: coffee ordering with Square payments, order tracking and coupons" />
 </p>
